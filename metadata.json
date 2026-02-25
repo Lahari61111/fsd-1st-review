@@ -1,0 +1,7 @@
+{
+  "name": "StayLocal - Homestay & Tourism Platform",
+  "description": "A comprehensive platform connecting travelers with authentic homestays and local tourism experiences.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
